@@ -2,13 +2,13 @@
 
 Runs every day at 2:00 AM.
 
-0 2 * * * /path/to/log_rotate.sh
+0 2 * * * /path/to/log_rotation.sh
 
 𝗕𝗮𝗰𝗸𝘂𝗽
 
 Runs every Sunday at 3:00 AM.
 
-0 3 * * 0 /path/to/backup.sh
+0 3 * * 0 /path/to/backups.sh
 
 𝗛𝗲𝗮𝗹𝘁𝗵 𝗖𝗵𝗲𝗰𝗸
 
